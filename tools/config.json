@@ -1,0 +1,33 @@
+{
+ "n": 3817,
+ "name": "Narrator Practice",
+ "function": "hands-on audio description trainer with progressive exercises and immediate feedback",
+ "palette": "#fb923c",
+ "layout": "pilltop",
+ "port": 38170,
+ "defaults": [
+  5.0,
+  28.0,
+  8.0,
+  70.0
+ ],
+ "result": [
+  140.0,
+  40.0,
+  28.0,
+  20.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Exercises per session",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Practice minutes per week",
+  "Exercises per week",
+  "Successful exercises per week",
+  "Sessions in 4 weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 60 L60 14 A46 46 0 0 1 100 82 Z\" fill=\"#fb923c\"/><circle cx=\"60\" cy=\"60\" r=\"46\" fill=\"none\" stroke=\"#fb923c\" stroke-width=\"6\"/></svg>"
+}
